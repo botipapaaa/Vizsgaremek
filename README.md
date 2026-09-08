@@ -6,11 +6,13 @@ Minecraft multiplayer szerver hálózati infrastruktúra, Cisco Packet Tracer k�
 
 A projekt célja egy biztonságos és jól működő hálózat kialakítása a RuneEmpire Minecraft szerver számára.
 
-A hálózat három telephelyből áll:
+A hálózat öt telephelyből áll:
 
 * Budapest – központi iroda
 * Pécs – fejlesztői és üzemeltetési iroda
-* EU-Central – szervertelephely
+* Sopron – szervertelephely
+* Prága - első külföldi szervertelephely
+* Hamburg - második külföldi szervertelephely
 
 A telephelyek site-to-site VPN kapcsolaton keresztül kommunikálnak egymással.
 
