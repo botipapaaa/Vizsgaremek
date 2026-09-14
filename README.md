@@ -8,11 +8,11 @@ A projekt célja egy biztonságos és jól működő hálózat kialakítása a R
 
 A hálózat öt telephelyből áll:
 
-* Budapest – központi iroda
+* Budapest – központi iroda és szervertelephely
 * Pécs – fejlesztői és üzemeltetési iroda
-* Sopron – szervertelephely
-* Prága - első külföldi szervertelephely
-* Hamburg - második külföldi szervertelephely
+* Koppenhága  - első külföldi telephely
+* Lyon - második külföldi szervertelephely
+* Athén - harmadik külföldi szervertelephely
 
 A telephelyek site-to-site VPN kapcsolaton keresztül kommunikálnak egymással.
 
